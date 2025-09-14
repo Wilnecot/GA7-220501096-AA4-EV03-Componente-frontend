@@ -1,0 +1,31 @@
+{
+  "name": "apimarket-frontend",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de apiarios - Frontend React.js",
+  "main": "frontend-apimarket/src/index.js",
+  "scripts": {
+    "start": "cd frontend-apimarket && npm start",
+    "build": "cd frontend-apimarket && npm run build",
+    "test": "cd frontend-apimarket && npm test",
+    "install-deps": "cd frontend-apimarket && npm install",
+    "dev": "cd frontend-apimarket && npm start"
+  },
+  "keywords": [
+    "react",
+    "apiarios",
+    "colmenas",
+    "produccion",
+    "frontend",
+    "sena"
+  ],
+  "author": "Wilmer Urda",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wilmerurda/apimarket-frontend"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
